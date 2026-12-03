@@ -1,0 +1,50 @@
+<!doctype html><html lang="en" data-lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title data-en="Home | MR BEARD DEVELOPER STUDIO" data-tr="Ana Sayfa | MR BEARD DEVELOPER STUDIO">Home | MR BEARD DEVELOPER STUDIO</title><link rel="stylesheet" href="style.css"><link rel="icon" href="assets/icon.png"><script>
+(function(){
+  function applyLang(lang){
+    if(lang!=='tr'&&lang!=='en')lang='en';
+    document.documentElement.setAttribute('data-lang',lang);
+    document.documentElement.lang=lang;
+    try{localStorage.setItem('mrbeard_lang',lang);}catch(e){}
+    document.querySelectorAll('[data-set-lang]').forEach(function(b){
+      var active=b.getAttribute('data-set-lang')===lang;
+      b.classList.toggle('active',active);
+      b.setAttribute('aria-pressed',active?'true':'false');
+    });
+    var t=document.querySelector('title[data-'+lang+']');
+    if(t)document.title=t.getAttribute('data-'+lang);
+  }
+  function applyTheme(theme){
+    if(theme!=='dark'&&theme!=='light')theme='light';
+    document.documentElement.setAttribute('data-theme',theme);
+    try{localStorage.setItem('mrbeard_theme',theme);}catch(e){}
+    document.querySelectorAll('[data-set-theme]').forEach(function(b){
+      var active=b.getAttribute('data-set-theme')===theme;
+      b.classList.toggle('active',active);
+      b.setAttribute('aria-pressed',active?'true':'false');
+    });
+  }
+  var savedLang=null;
+  try{savedLang=localStorage.getItem('mrbeard_lang');}catch(e){}
+  if(!savedLang){
+    var nl=(navigator.language||navigator.userLanguage||'en').toLowerCase();
+    savedLang=nl.startsWith('tr')?'tr':'en';
+  }
+  var savedTheme=null;
+  try{savedTheme=localStorage.getItem('mrbeard_theme');}catch(e){}
+  if(!savedTheme){
+    savedTheme=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';
+  }
+  applyLang(savedLang);
+  applyTheme(savedTheme);
+  document.addEventListener('DOMContentLoaded',function(){
+    applyLang(document.documentElement.getAttribute('data-lang')||savedLang);
+    applyTheme(document.documentElement.getAttribute('data-theme')||savedTheme);
+    document.querySelectorAll('[data-set-lang]').forEach(function(b){
+      b.addEventListener('click',function(){applyLang(b.getAttribute('data-set-lang'));});
+    });
+    document.querySelectorAll('[data-set-theme]').forEach(function(b){
+      b.addEventListener('click',function(){applyTheme(b.getAttribute('data-set-theme'));});
+    });
+  });
+})();
+</script></head><body><main><div class="top-bar"><div class="switch-group" role="group" aria-label="Theme / Tema"><button type="button" class="switch-btn" data-set-theme="light" title="Light / Gündüz">☀️ <span lang="en">Light</span><span lang="tr">Gündüz</span></button><button type="button" class="switch-btn" data-set-theme="dark" title="Dark / Gece">🌙 <span lang="en">Dark</span><span lang="tr">Gece</span></button></div><div class="switch-group" role="group" aria-label="Language / Dil"><button type="button" class="switch-btn" data-set-lang="en">EN</button><button type="button" class="switch-btn" data-set-lang="tr">TR</button></div></div><header><img class="l" src="assets/logo-light.png" alt="MR BEARD DEVELOPER STUDIO logo"><img class="d" src="assets/logo-dark.png" alt="MR BEARD DEVELOPER STUDIO logo"></header><nav><a href="index.html"><span lang="en">Home</span><span lang="tr">Ana Sayfa</span></a><a href="privacy.html"><span lang="en">Privacy Policy</span><span lang="tr">Gizlilik Politikası</span></a><a href="terms.html"><span lang="en">Terms of Use</span><span lang="tr">Kullanım Koşulları</span></a><a href="data-deletion.html"><span lang="en">Data Deletion</span><span lang="tr">Veri Silme</span></a></nav><h1 style="text-align:center">MR BEARD DEVELOPER STUDIO</h1><p style="text-align:center"><span lang="en">Independent mobile game studio.</span><span lang="tr">Bağımsız mobil oyun stüdyosu.</span></p><div class="c"><ul><li><a href="privacy.html"><span lang="en">Privacy Policy</span><span lang="tr">Gizlilik Politikası</span></a></li><li><a href="terms.html"><span lang="en">Terms of Use</span><span lang="tr">Kullanım Koşulları</span></a></li><li><a href="data-deletion.html"><span lang="en">Data Deletion</span><span lang="tr">Veri Silme</span></a></li><li><span lang="en">Support: </span><span lang="tr">Destek: </span><a href="mailto:mr.beard.dev@gmail.com">mr.beard.dev@gmail.com</a></li></ul></div><footer>© 2026 MR BEARD DEVELOPER STUDIO · <a href="mailto:mr.beard.dev@gmail.com">mr.beard.dev@gmail.com</a></footer></main></body></html>

@@ -170,7 +170,8 @@ bold-win.com, 1013, RESELLER, 71746737d0bab951
 monetrix.ai, 10761, RESELLER
 my-cast.tv, 987033, RESELLER, 8c33fe1bd714ffd7
 targetbetter.com, 82228, RESELLER
-facebook.com, 1710522357297583, DIRECT, c3e20eee3f780d68
+facebook.com, 1721510526428445, DIRECT, c3e20eee3f780d68
+facebook.com, 1871867004009959, DIRECT, c3e20eee3f780d68
 bigo.sg, 1oln6vngwu, DIRECT
 adingenious.com, 70392, RESELLER
 start.io, 115550145, RESELLER

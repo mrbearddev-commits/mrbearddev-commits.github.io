@@ -1,0 +1,20 @@
+# MR BEARD Developer Studio
+
+> Independent developer of mobile puzzle games: Color Clock - Pin Wheel (Android) and Gizmo Word - 3D Word Puzzle (iOS).
+
+## Games
+
+- [Color Clock - Pin Wheel by MR BEARD](https://play.google.com/store/apps/details?id=com.mrbearddev.ColorClock): Color matching puzzle game on Google Play. Spin the wheel, match the colors and beat the clock.
+- [Gizmo Word - 3D Word Puzzle by MR BEARD](https://apps.apple.com/tr/app/gizmo-word-3d-word-puzzle/id6847301286): 3D word puzzle game on the App Store. Spin a cube to reveal letters and fill a crossword grid before time runs out. 1,000+ levels, daily puzzle, leaderboard and hints, in English and Turkish.
+
+## Website
+
+- [Games (English)](https://mrbearddev-commits.github.io/portfolio/)
+- [Oyunlar (Türkçe)](https://mrbearddev-commits.github.io/portfolio/tr/)
+- [Privacy Policy](https://mrbearddev-commits.github.io/privacy.html)
+- [Terms of Use](https://mrbearddev-commits.github.io/terms.html)
+- [Data Deletion](https://mrbearddev-commits.github.io/data-deletion.html)
+
+## Contact
+
+- mr.beard.dev@gmail.com
